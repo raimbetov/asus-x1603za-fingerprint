@@ -1,0 +1,43 @@
+HARDWARE INFORMATION
+====================
+
+Laptop Model: ASUS Vivobook_ASUSLaptop X1603ZA_X1603ZA
+CPU: 12th Gen Intel Core i3-1220P
+OS: Ubuntu 24.04 (Kubuntu)
+Kernel: 6.14.0-34-generic
+
+FINGERPRINT SENSOR DETAILS
+===========================
+
+SPI Device: spi-ELAN7001:00 (on /sys/bus/spi/devices/)
+HID Device: 04F3:3212 (ELAN Touchpad with integrated fingerprint sensor)
+Sensor Model: eFSA80SC (ID 0xe)
+Sensor Size: 80x80 pixels
+Connection: SPI bus (not USB)
+
+Detected by fwupd:
+- Vendor: ELAN Microelectronics (HIDRAW:0x04F3)
+- Device: 04F3:3212
+- Module: 00A8
+
+KERNEL CONFIGURATION
+====================
+
+Required kernel parameter (already set):
+  spidev.bufsiz=16642
+
+This is required for the eFSA80SC sensor to function properly.
+
+SOFTWARE VERSIONS
+=================
+
+Original libfprint: 1.94.7+tod1-0ubuntu5~24.04.4
+Patched libfprint: 1.94.7+tod1-0ubuntu4 (custom build)
+fprintd: 1.94.3-1
+
+DRIVER INFORMATION
+==================
+
+Driver: elanspi (part of libfprint)
+Driver file: libfprint/drivers/elanspi.c and elanspi.h
+Status: Driver exists in Ubuntu's libfprint, but device ID 0x3212 was missing

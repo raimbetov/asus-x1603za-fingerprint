@@ -1,0 +1,101 @@
+FINGERPRINT SENSOR FIX - FILE MANIFEST
+=======================================
+
+Directory: /home/raimbetov/Downloads/fingerprint-sensor-fix/
+
+FILES INCLUDED:
+
+1. README.md (8.8 KB)
+   - Complete documentation
+   - Problem description, solution, installation methods
+   - Testing results and known limitations
+   - Troubleshooting guide
+   - START HERE for full details
+
+2. QUICK-START.md (2.1 KB)  
+   - Fast installation guide
+   - Commands to run for quick setup
+   - Basic troubleshooting
+   - For users who want to get started immediately
+
+3. UPSTREAM-SUBMISSION.md (6.0 KB)
+   - Guide for submitting fix to libfprint project
+   - Step-by-step GitLab workflow
+   - Ubuntu bug report template
+   - For contributing back to open source
+
+4. add-device-0x3212.patch (788 bytes)
+   - The actual code change
+   - Unified diff format
+   - Apply to libfprint source tree
+   - For developers rebuilding from source
+
+5. system-info.txt (1.1 KB)
+   - Hardware specifications
+   - Software versions
+   - Sensor details
+   - Kernel configuration
+   - For reference and bug reports
+
+6. libfprint-2-2_1.94.7+tod1-0ubuntu4_amd64.deb (265 KB)
+   - MAIN LIBRARY - patched libfprint with device ID added
+   - Install this to enable sensor detection
+   - Ubuntu 24.04 compatible
+
+7. libfprint-2-tod1_1.94.7+tod1-0ubuntu4_amd64.deb (63 KB)
+   - TOD DRIVERS - Touch OEM drivers library
+   - Install alongside main library
+   - Required for complete functionality
+
+QUICK INSTALLATION:
+===================
+
+sudo dpkg -i libfprint-2-2_*.deb libfprint-2-tod1_*.deb
+systemctl restart fprintd
+fprintd-list $USER
+
+See QUICK-START.md for detailed installation steps.
+
+SHARING THIS FIX:
+=================
+
+You can share this entire directory with other ASUS Vivobook X1603ZA users.
+
+Recommended sharing methods:
+- GitHub repository
+- Google Drive / Dropbox
+- ASUS Linux forum post
+- Reddit r/linuxhardware
+- Ubuntu Forums
+
+UPSTREAM SUBMISSION:
+====================
+
+Please help get this fix into official libfprint!
+
+See UPSTREAM-SUBMISSION.md for instructions on:
+- Submitting to libfprint GitLab
+- Filing Ubuntu bug report
+
+This benefits all future Linux users with this hardware.
+
+LICENSE:
+========
+
+Documentation: Public domain / CC0
+Patch: Same license as libfprint (LGPL 2.1+)
+Binary packages: Built from Ubuntu source (LGPL 2.1+)
+
+CONTACT:
+========
+
+Created: November 3, 2025
+Hardware: ASUS Vivobook X1603ZA
+Sensor: ELAN7001 / 04F3:3212 / eFSA80SC
+
+For questions, improvements, or to report success/failure:
+- Post in Linux hardware forums
+- Submit to libfprint project
+- File Ubuntu bug report
+
+Thank you for supporting Linux hardware compatibility!
